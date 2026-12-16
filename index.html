@@ -52,12 +52,20 @@ main{padding:36px 42px 60px;max-width:1220px;width:100%;margin:auto;align-self:s
 .atlas-link.secondary-atlas{border:1px solid #ffffff55;color:white;margin-top:8px}
 .atlas-link:hover{background:#e1f2ef;color:var(--deep)}
 .atlas-disclaimer{margin-top:10px;font-size:11px;color:#c8dcda;line-height:1.5}
+/* Mobile numeric keyboards may omit the minus key. The visible sign control
+   is independent of the number field and supports both pre- and post-entry. */
+.signed-input{overflow:hidden}
+.sign-toggle{height:100%;min-height:44px;flex:0 0 36px;display:grid;place-items:center;border:0;border-right:1px solid #cbdad7;background:#edf4f2;color:var(--teal);font-weight:800;font-size:23px;line-height:1;padding:0;border-radius:9px 0 0 9px;touch-action:manipulation}
+.sign-toggle[aria-pressed="true"]{background:var(--deep);color:white;border-color:var(--deep)}
+.sign-toggle:focus-visible{outline-offset:-3px}
+.signed-input input{padding-left:8px;padding-right:6px;border-radius:0 9px 9px 0}
+@media(max-width:600px){.sign-toggle{flex-basis:32px;font-size:21px}.signed-input input{padding-left:5px!important;padding-right:4px!important;min-width:0}.signed-input{height:48px}}
 </style>
 </head>
 <body>
 <header>
 <div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v7l-5.4 8.3A1.8 1.8 0 0 0 6.1 21h11.8a1.8 1.8 0 0 0 1.5-2.7L14 10V3M8 15h8"/><circle cx="10" cy="17.5" r=".6"/><circle cx="14.4" cy="18.5" r=".6"/></svg></div>
-<div class="brand">LAB Toolkit<small>RESEARCH TOOLS</small></div><span class="version">v0.6</span>
+<div class="brand">LAB Toolkit<small>RESEARCH TOOLS</small></div><span class="version">v0.7</span>
 </header>
 <div class="layout">
 <aside><div class="nav-label">WORKSPACE</div><nav class="nav" aria-label="메인 메뉴">
@@ -86,11 +94,11 @@ main{padding:36px 42px 60px;max-width:1220px;width:100%;margin:auto;align-self:s
 <div class="section"><label class="field-label">Bregma–Lambda distance</label><div class="fields"><div class="field"><label class="field-label" for="reference">기준 거리</label><div class="input-wrap"><input id="reference" type="number" step="any" min="0.01" value="9.00" inputmode="decimal" readonly><span>mm</span></div></div><div class="field"><label class="field-label" for="distance">실측 거리</label><div class="input-wrap"><input id="distance" type="number" step="any" min="0.01" placeholder="예: 8.55" inputmode="decimal" required><span>mm</span></div></div></div>
 
 </div>
-<div class="section"><h2>Target coordinates (mm)</h2><p class="hint" style="margin:4px 0 13px">Atlas 기준 목표 좌표를 부호까지 입력하세요.</p>
+<div class="section"><h2>Target coordinates (mm)</h2><p class="hint" style="margin:4px 0 13px">각 좌표의 +/− 버튼으로 부호를 바꿀 수 있습니다.</p>
 <div class="axis-inputs">
-<div class="field"><label class="axis-label" for="ap">AP (Y축)</label><div class="input-wrap"><input id="ap" type="number" step="any" placeholder="0.00" inputmode="decimal" required><span>mm</span></div></div>
-<div class="field"><label class="axis-label" for="ml">ML (X축)</label><div class="input-wrap"><input id="ml" type="number" step="any" placeholder="0.00" inputmode="decimal" required><span>mm</span></div></div>
-<div class="field"><label class="axis-label" for="dv">DV (Z축)</label><div class="input-wrap"><input id="dv" type="number" step="any" placeholder="0.00" inputmode="decimal" required><span>mm</span></div></div>
+<div class="field"><label class="axis-label" for="ap">AP (Y축)</label><div class="input-wrap signed-input"><button type="button" class="sign-toggle" id="sign-ap" aria-label="AP 음수 부호 전환" aria-pressed="false" title="양수/음수 전환">+</button><input id="ap" type="number" step="any" placeholder="0.00" inputmode="decimal" required></div></div>
+<div class="field"><label class="axis-label" for="ml">ML (X축)</label><div class="input-wrap signed-input"><button type="button" class="sign-toggle" id="sign-ml" aria-label="ML 음수 부호 전환" aria-pressed="false" title="양수/음수 전환">+</button><input id="ml" type="number" step="any" placeholder="0.00" inputmode="decimal" required></div></div>
+<div class="field"><label class="axis-label" for="dv">DV (Z축)</label><div class="input-wrap signed-input"><button type="button" class="sign-toggle" id="sign-dv" aria-label="DV 음수 부호 전환" aria-pressed="false" title="양수/음수 전환">+</button><input id="dv" type="number" step="any" placeholder="0.00" inputmode="decimal" required></div></div>
 </div>
 </div>
 <div class="actions"><button class="primary" type="submit">좌표 계산</button><button class="secondary" type="button" id="clear">초기화</button></div><p class="err" id="error" role="alert"></p>
@@ -143,12 +151,15 @@ document.addEventListener("touchmove",e=>{if(!swipe)return;if(e.touches.length!=
 document.addEventListener("touchcancel",()=>{swipe=null},{passive:true});
 document.addEventListener("touchend",e=>{const start=swipe;swipe=null;if(!start||e.changedTouches.length!==1||currentPage!==start.page)return;if(shouldGoBack(start,e.changedTouches[0]))goBack()},{passive:true});
 function clearResult(){result=null;["out-ap","out-ml","out-dv","out-factor"].forEach(k=>$(k).textContent="—");$("status").textContent="입력 대기";$("result-desc").textContent="좌표를 입력한 뒤 계산하세요.";$("copy").disabled=true;$("atlas-section").hidden=true;$("atlas-original").removeAttribute("href");$("atlas-corrected").removeAttribute("href");$("error").textContent=""}
-function setSpecies(value,clear=true){species=value;const rat=value==="Rat";$("rat").classList.toggle("selected",rat);$("mouse").classList.toggle("selected",!rat);$("rat").setAttribute("aria-pressed",String(rat));$("mouse").setAttribute("aria-pressed",String(!rat));$("reference").readOnly=true;$("reference").value=rat?"9.00":"4.20";$("distance").placeholder=rat?"예: 8.55":"예: 4.00";$("species-note").textContent=rat?"Rat · K0001 ver.1.3.1, 연구실 확인 규칙 (9 mm 미만만 보정)":"Mouse · 연구실 설정 기준 4.20 mm (기준 미만만 보정)";if(clear){["distance","ap","ml","dv"].forEach(id=>$(id).value="");clearResult()}}
+const axisSigns={ap:false,ml:false,dv:false};
+function setAxisSign(id,negative){axisSigns[id]=Boolean(negative);const b=$("sign-"+id);b.textContent=negative?"−":"+";b.setAttribute("aria-pressed",String(Boolean(negative)))}
+function setSpecies(value,clear=true){species=value;const rat=value==="Rat";$("rat").classList.toggle("selected",rat);$("mouse").classList.toggle("selected",!rat);$("rat").setAttribute("aria-pressed",String(rat));$("mouse").setAttribute("aria-pressed",String(!rat));$("reference").readOnly=true;$("reference").value=rat?"9.00":"4.20";$("distance").placeholder=rat?"예: 8.55":"예: 4.00";$("species-note").textContent=rat?"Rat · K0001 ver.1.3.1, 연구실 확인 규칙 (9 mm 미만만 보정)":"Mouse · 연구실 설정 기준 4.20 mm (기준 미만만 보정)";if(clear){["distance","ap","ml","dv"].forEach(id=>$(id).value="");Object.keys(axisSigns).forEach(id=>setAxisSign(id,false));clearResult()}}
 $("rat").addEventListener("click",()=>{if(species!=="Rat")setSpecies("Rat")});$("mouse").addEventListener("click",()=>{if(species!=="Mouse")setSpecies("Mouse")});
 $("clear").addEventListener("click",()=>setSpecies(species));
-fields.forEach(id=>$(id).addEventListener("input",clearResult));
+fields.forEach(id=>$(id).addEventListener("input",()=>{if(Object.prototype.hasOwnProperty.call(axisSigns,id)){const raw=$(id).value;if(raw.startsWith("-")){setAxisSign(id,true);$(id).value=raw.slice(1)}}clearResult()}));
+Object.keys(axisSigns).forEach(id=>$("sign-"+id).addEventListener("click",()=>{setAxisSign(id,!axisSigns[id]);const raw=$(id).value;if(raw.startsWith("-"))$(id).value=raw.slice(1);clearResult()}));
 function fail(s){clearResult();$("error").textContent=s;}
-function value(id){const raw=$(id).value.trim();return raw===""?NaN:Number(raw)}
+function value(id){const raw=$(id).value.trim();if(raw==="")return NaN;const n=Number(raw);if(Object.prototype.hasOwnProperty.call(axisSigns,id))return (axisSigns[id]||n<0)?-Math.abs(n):Math.abs(n);return n}
 function fmt(v,n=2){if(Math.abs(v)<.5*Math.pow(10,-n))v=0;return v.toFixed(n)}
 function calculate(reference,distance,coordinates,rule){const ratio=distance/reference;let factor=1;if(rule==="under"&&distance<reference)factor=ratio;if(rule==="both")factor=ratio;return {factor,coordinates:coordinates.map(x=>x*factor)}}
 function atlasUrl(species,coords){const path=species==="Mouse"?"mouse-brain-atlas":"rat-brain-atlas";const url=new URL("https://labs.gaidi.ca/"+path+"/");url.searchParams.set("ml",String(coords[1]));url.searchParams.set("ap",String(coords[0]));url.searchParams.set("dv",String(coords[2]));return url.href}
