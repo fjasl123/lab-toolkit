@@ -107,7 +107,7 @@ main{padding:36px 42px 60px;max-width:1220px;width:100%;margin:auto;align-self:s
 <body>
 <header>
 <div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v7l-5.4 8.3A1.8 1.8 0 0 0 6.1 21h11.8a1.8 1.8 0 0 0 1.5-2.7L14 10V3M8 15h8"/><circle cx="10" cy="17.5" r=".6"/><circle cx="14.4" cy="18.5" r=".6"/></svg></div>
-<div class="brand">LAB Toolkit<small>RESEARCH TOOLS</small></div><span class="version">v1.13</span>
+<div class="brand">LAB Toolkit<small>RESEARCH TOOLS</small></div><span class="version">v1.14</span>
 </header>
 <div class="layout">
 <aside><div class="nav-label">WORKSPACE</div><nav class="nav" aria-label="메인 메뉴">
@@ -660,7 +660,7 @@ async function ptApi(path,options={},token=""){
  const r=await fetch(AB_SUPABASE_URL.replace(/\/$/,"")+path,{...options,headers,cache:"no-store"});
  let d=null;try{d=await r.json()}catch{}if(!r.ok)throw Error(typeof d?.error==="string"?d.error:r.status===404?"공유 기능 서버 설정이 아직 필요합니다.":"요청 실패 ("+r.status+").");return d;
 }
-function ptEdge(action,data={},auth=false){return ptApi("/functions/v1/lab-portal",{method:"POST",body:JSON.stringify({action,...data})},auth?ptToken:"")}
+function ptEdge(action,data={},auth=false){return ptApi("/functions/v1/clever-task",{method:"POST",body:JSON.stringify({action,...data})},auth?ptToken:"")}
 function ptRest(path,opt={}){if(!ptToken)throw Error("로그인이 필요합니다.");return ptApi("/rest/v1/"+path,opt,ptToken)}
 function ptShowTab(join){$("pt-login").hidden=join;$("pt-join").hidden=!join;$("pt-login-tab").classList.toggle("selected",!join);$("pt-join-tab").classList.toggle("selected",join);$("pt-login-tab").setAttribute("aria-pressed",String(!join));$("pt-join-tab").setAttribute("aria-pressed",String(join));$("pt-auth-status").textContent=""}
 $("pt-login-tab").addEventListener("click",()=>ptShowTab(false));$("pt-join-tab").addEventListener("click",()=>ptShowTab(true));
