@@ -102,12 +102,24 @@ main{padding:36px 42px 60px;max-width:1220px;width:100%;margin:auto;align-self:s
 @media(max-width:360px){.nav button{font-size:9px}}
 .ab-summary{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-bottom:16px}.ab-summary strong{display:block;font-size:24px;color:var(--ink);margin-top:5px}.ab-summary .ab-warn,.ab-warn{color:#a64d12!important}.ab-toolbar{margin-bottom:16px}.ab-filters{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:12px}.ab-filters select{flex:1;min-width:130px}.ab-actions{display:flex;flex-wrap:wrap;gap:8px}.ab-actions button{flex:0 1 auto}.ab-list{display:grid;gap:12px;margin:16px 0}.ab-item{padding:16px}.ab-item-low{border-color:#e4a968!important;background:#fffaf4}.ab-item-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}.ab-item-head>div{min-width:0;overflow-wrap:anywhere}.ab-item h2{margin:4px 0;font-size:19px}.ab-stock{white-space:nowrap;background:#f0f3f2;color:#516b66;border-radius:20px;padding:5px 9px;font-size:12px}.ab-stock.low{background:#ffdfba;color:#8d480f;font-weight:bold}.ab-delete{color:#a13737!important}.ab-detail{margin:10px 0;font-size:14px}.ab-detail summary{cursor:pointer;color:#126b6c;font-weight:600;padding:6px 0}.ab-detail-grid{display:grid;grid-template-columns:minmax(85px,0.6fr) minmax(0,1.4fr);gap:7px;margin:8px 0;font-size:13px}.ab-detail-grid dt{color:#627579}.ab-detail-grid dd{margin:0;overflow-wrap:anywhere}.ab-detail-grid a{color:#126b6c;text-decoration:underline}.ab-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}.ab-field{display:grid;gap:5px;font-size:13px;font-weight:600;min-width:0}.ab-field input{width:100%;min-width:0;padding:10px 9px;border:1px solid #cbdad7;border-radius:10px;background:white;color:var(--ink);font:inherit;font-size:16px}.ab-log-entry{border-top:1px solid #dfe7e4;padding:12px 0;overflow-wrap:anywhere}.ab-log-entry p{margin:5px 0}.ab-log-entry:first-child{border-top:0}#ab-form-card{margin-bottom:16px}#ab-log-card{margin-top:16px}@media(max-width:420px){.ab-fields{grid-template-columns:1fr}.ab-item{padding:14px}.ab-actions button{font-size:13px}}
 .mol-search-row{display:flex;gap:8px;align-items:stretch;margin-top:5px}.mol-search-row .input-wrap{flex:1;min-width:0}.mol-search-row button{flex:0 0 auto}.mol-results{display:grid;gap:8px;margin:12px 0}.mol-result{border:1px solid #cbdad7;border-radius:10px;padding:11px;text-align:left;background:#f8fbfa;color:var(--ink);font:inherit;cursor:pointer}.mol-result strong,.mol-result span{display:block;overflow-wrap:anywhere}.mol-result span{font-size:12px;color:#627579;margin-top:4px}.mol-result:focus-visible,.mol-result:hover{border-color:#16806c;background:#eaf5f0}.mol-unit-row{display:flex;gap:6px;align-items:stretch}.mol-unit-row .input-wrap{flex:1;min-width:0}.mol-unit-row select{width:auto;flex:0 0 auto;max-width:90px}.mol-search-card a{color:#126b6c;text-decoration:underline}@media(max-width:420px){.mol-search-row button{padding:8px 12px}.mol-unit-row select{padding:8px 5px}}
-.ab-pass-toggle{flex:0 0 auto;padding:6px 10px!important;min-height:34px;font-size:12px!important;margin-right:4px}.ab-pass-toggle:focus-visible{outline:2px solid #126b6c}.portal-card{margin-bottom:16px}.portal-card form>.field-label{display:block;margin-top:14px}.portal-text{display:block;width:100%;padding:12px;border:1px solid #cbdad7;border-radius:10px;resize:vertical;background:white;color:var(--ink);font:inherit;font-size:16px;box-sizing:border-box}.portal-body{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.6}.portal-reply{background:#f0f5f3;border-radius:10px;padding:12px;margin:10px 0}.portal-card .actions{flex-wrap:wrap}#pt-members .card{padding:12px}#pt-members .actions button{flex:0 1 auto;font-size:13px}</style>
+.ab-pass-toggle{flex:0 0 auto;padding:6px 10px!important;min-height:34px;font-size:12px!important;margin-right:4px}.ab-pass-toggle:focus-visible{outline:2px solid #126b6c}.portal-card{margin-bottom:16px}.portal-card form>.field-label{display:block;margin-top:14px}.portal-text{display:block;width:100%;padding:12px;border:1px solid #cbdad7;border-radius:10px;resize:vertical;background:white;color:var(--ink);font:inherit;font-size:16px;box-sizing:border-box}.portal-body{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.6}.portal-reply{background:#f0f5f3;border-radius:10px;padding:12px;margin:10px 0}.portal-card .actions{flex-wrap:wrap}#pt-members .card{padding:12px}#pt-members .actions button{flex:0 1 auto;font-size:13px}/* Session preferences and administrator task indicators. */
+.session-pref{margin-top:14px;display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);min-height:30px}
+.session-pref input{width:19px;height:19px;flex:none;accent-color:var(--teal)}
+.alert-badge{display:inline-grid;place-items:center;min-width:24px;height:24px;padding:0 6px;border-radius:999px;color:white;background:#d32736;font-size:12px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums;vertical-align:middle}
+.alert-badge[hidden],#admin-alerts[hidden],#header-alert[hidden]{display:none!important}
+.tool-card>.alert-badge:not([hidden])+.arrow{visibility:hidden}
+.tool-card>.alert-badge{position:absolute;right:13px;top:13px;box-shadow:0 0 0 3px white}
+#header-alert{display:flex;align-items:center;justify-content:center;gap:5px;border:0;background:var(--soft);color:var(--deep);border-radius:10px;min-height:36px;padding:5px 8px;font-size:12px;font-weight:700;white-space:nowrap}
+#admin-alerts{margin-top:16px;padding:16px;display:grid;gap:10px}
+#admin-alerts .alert-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#admin-alerts .alert-links button{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;min-height:44px;padding:9px 11px}
+@media(max-width:360px){#header-alert .header-alert-label{display:none}#admin-alerts .alert-links button{font-size:12px;padding:8px}}
+</style>
 </head>
 <body>
 <header>
 <div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v7l-5.4 8.3A1.8 1.8 0 0 0 6.1 21h11.8a1.8 1.8 0 0 0 1.5-2.7L14 10V3M8 15h8"/><circle cx="10" cy="17.5" r=".6"/><circle cx="14.4" cy="18.5" r=".6"/></svg></div>
-<div class="brand">LAB Toolkit<small>RESEARCH TOOLS</small></div><span class="version">v1.14</span>
+<div class="brand">LAB Toolkit<small>RESEARCH TOOLS</small></div><span class="version">v1.15</span><button id="header-alert" type="button" hidden aria-label="관리자 알림 보기"><span class="header-alert-label">알림</span><span class="alert-badge" id="alert-total" hidden></span></button>
 </header>
 <div class="layout">
 <aside><div class="nav-label">WORKSPACE</div><nav class="nav" aria-label="메인 메뉴">
@@ -120,6 +132,7 @@ main{padding:36px 42px 60px;max-width:1220px;width:100%;margin:auto;align-self:s
 <div><h1>LAB Toolkit</h1><p>연구실 실험 계산 도구 모음</p></div>
 <svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="60" cy="60" r="49"/><circle cx="60" cy="60" r="32"/><circle cx="60" cy="60" r="15"/><path d="M60 1v118M1 60h118M18 18l84 84M102 18l-84 84"/><circle cx="60" cy="60" r="5" fill="currentColor"/></svg>
 </div>
+<div class="card" id="admin-alerts" hidden><div class="result-head"><h2>관리자 알림</h2><button type="button" class="secondary" id="alert-refresh">새로고침</button></div><div class="alert-links"><button class="secondary" type="button" data-page="suggestions">미처리 건의사항 <span class="alert-badge" id="alert-home-sg" hidden></span></button><button class="secondary" type="button" id="alert-open-members">가입 승인 대기 <span class="alert-badge" id="alert-home-members" hidden></span></button></div><p class="hint" id="alert-status" role="status"></p></div>
 <h2 class="section-title">Animal Experiment</h2>
 <div class="tool-list"><button type="button" data-page="calculator" class="tool-card"><span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="11"/><path d="M16 2v28M2 16h28"/><circle cx="16" cy="16" r="4"/></svg></span><span class="tile-content"><strong>Stereotaxic Calculator</strong><p>뇌 정위 좌표 보정</p></span><span class="tile-state ready">사용 가능</span><span class="arrow" aria-hidden="true">›</span></button><button type="button" data-page="prep" class="tool-card"><span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 7 13 13M20 4l8 8M22 6l-4 4M26 10l-4 4M9 10l13 13M11 12l-7 7v4l4 4h4l7-7M4 27l-2 3M13 16l2-2M16 19l2-2"/></svg></span><span class="tile-content"><strong>Dose Calculator</strong><p>약물 제조량 · 체중별 투여량</p></span><span class="tile-state ready">사용 가능</span><span class="arrow" aria-hidden="true">›</span></button></div>
 <h2 class="section-title">Protein &amp; Cell Biology</h2>
@@ -127,7 +140,7 @@ main{padding:36px 42px 60px;max-width:1220px;width:100%;margin:auto;align-self:s
 <h2 class="section-title">Lab Inventory</h2><div class="tool-list"><button type="button" data-page="antibodies" class="tool-card"><span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3l7 7 7-7M12 10v10M3 5l7 7M21 5l-7 7"/></svg></span><span class="tile-content"><strong>Antibody Inventory</strong><p>항체 재고 · 잔량 부족 · 삭제 이력</p></span><span class="arrow" aria-hidden="true">›</span></button></div>
 <h2 class="section-title">Solution Preparation</h2>
 <div class="tool-list"><article class="tool-card planned"><span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m21 4 7 7M23 6l-4 4M19 10l3 3L9 26H5v-4l14-12ZM8 26l-2 3M8 22l4 4"/><path d="M24 24c-1-2-3-4-3-4s-3 3-3 5a3 3 0 0 0 6 0"/></svg></span><span class="tile-content"><strong>Dilution Calculator</strong><p>희석 배수 및 첨가량</p></span><span class="tile-state">준비 중</span></article><button type="button" class="tool-card" data-page="molarity"><span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 5v22M6 11h20M8 11l-5 10h10L8 11Zm16 0-5 10h10l-5-10ZM11 27h10"/><circle cx="16" cy="7" r="2"/></svg></span><span class="tile-content"><strong>Molarity Calculator</strong><p>몰농도 및 시약 무게</p></span><span class="tile-state ready">사용 가능</span><span class="arrow" aria-hidden="true">›</span></button><article class="tool-card planned"><span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4h8M13 4v9l-8 13a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2l-8-13V4M9 20h14"/><circle cx="13" cy="24" r="1"/><circle cx="19" cy="25" r=".7"/></svg></span><span class="tile-content"><strong>Buffer Maker</strong><p>Buffer 제조량 및 조성</p></span><span class="tile-state">준비 중</span></article></div>
-<h2 class="section-title">Lab Community</h2><div class="tool-list"><button type="button" class="tool-card" data-page="suggestions"><span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="5" width="20" height="22" rx="3"/><path d="M11 11h10M11 16h10M11 21h7"/></svg></span><span class="tile-content"><strong>Suggestions</strong><p>건의사항 · 관리자 답변</p></span><span class="arrow" aria-hidden="true">›</span></button><button type="button" class="tool-card" data-page="research"><span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="5" width="20" height="22" rx="3"/><path d="M11 11h10M11 16h10M11 21h7"/></svg></span><span class="tile-content"><strong>Research Notes</strong><p>개인 연구노트 · 회원가입</p></span><span class="arrow" aria-hidden="true">›</span></button></div>
+<h2 class="section-title">Lab Community</h2><div class="tool-list"><button type="button" class="tool-card" data-page="suggestions"><span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="5" width="20" height="22" rx="3"/><path d="M11 11h10M11 16h10M11 21h7"/></svg></span><span class="tile-content"><strong>Suggestions</strong><p>건의사항 · 관리자 답변</p></span><span id="alert-tile-sg" class="alert-badge" hidden></span><span class="arrow" aria-hidden="true">›</span></button><button type="button" class="tool-card" data-page="research"><span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="5" width="20" height="22" rx="3"/><path d="M11 11h10M11 16h10M11 21h7"/></svg></span><span class="tile-content"><strong>Research Notes</strong><p>개인 연구노트 · 회원가입</p></span><span id="alert-tile-members" class="alert-badge" hidden></span><span class="arrow" aria-hidden="true">›</span></button></div>
 </section>
 <section id="calculator" hidden>
 <div class="page-head"><button class="back" id="back-button" type="button" aria-label="이전 화면으로 돌아가기">← Home</button><h1>Stereotaxic Calculator</h1><p class="subtitle">Bregma–Lambda 거리 및 입력 좌표를 이용한 보정 계산</p></div>
@@ -273,7 +286,7 @@ main{padding:36px 42px 60px;max-width:1220px;width:100%;margin:auto;align-self:s
 <div class="page-head"><button class="back" data-page="home" type="button">← Home</button><h1>Antibody Inventory</h1><p class="subtitle">항체 및 Serum 공용 재고 관리</p></div>
 <div class="card" id="ab-login-card">
 <h2>랩실 공동 접속</h2><p class="hint" id="ab-setup-note">공용 접속코드를 입력하세요.</p>
-<form id="ab-login-form"><label class="field-label" for="ab-password">접속코드</label><div class="input-wrap"><input id="ab-password" type="password" required autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="랩실 공용 접속코드"><button id="ab-password-show" class="secondary ab-pass-toggle" type="button" aria-pressed="false">보기</button></div><div class="actions"><button class="primary" id="ab-login-submit" type="submit">접속하기</button></div><p id="ab-password-hint" class="hint">한글·영문 모두 입력 가능합니다. 한글은 접속 시 영문 두벌식 자판 입력으로 자동 변환됩니다.</p></form>
+<form id="ab-login-form"><label class="field-label" for="ab-password">접속코드</label><div class="input-wrap"><input id="ab-password" type="password" required autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="랩실 공용 접속코드"><button id="ab-password-show" class="secondary ab-pass-toggle" type="button" aria-pressed="false">보기</button></div><label class="session-pref"><input id="ab-remember" type="checkbox">로그인 유지 (개인 기기에서만)</label><div class="actions"><button class="primary" id="ab-login-submit" type="submit">접속하기</button></div><p id="ab-password-hint" class="hint">한글·영문 모두 입력 가능합니다. 한글은 접속 시 영문 두벌식 자판 입력으로 자동 변환됩니다.</p></form>
 <p id="ab-login-error" class="err" role="alert"></p></div>
 <div id="ab-workspace" hidden>
 <div class="card ab-summary"><div><span class="small">보유 항목</span><strong id="ab-total">—</strong></div><div><span class="small">잔량 거의 없음</span><strong id="ab-low-count" class="ab-warn">—</strong></div><button id="ab-logout" type="button" class="secondary">접속 종료</button></div>
@@ -326,7 +339,7 @@ main{padding:36px 42px 60px;max-width:1220px;width:100%;margin:auto;align-self:s
 <div class="page-head"><button class="back" data-page="home" type="button">← Home</button><h1>Research Notes</h1><p class="subtitle">개인 연구노트 · 회원 및 관리자 관리</p></div>
 <div class="card portal-card" id="pt-auth">
 <div class="seg" role="group"><button id="pt-login-tab" class="selected" aria-pressed="true" type="button">로그인</button><button id="pt-join-tab" aria-pressed="false" type="button">회원가입</button></div>
-<form id="pt-login"><label class="field-label" for="pt-id">ID</label><div class="input-wrap"><input id="pt-id" required autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="ID"></div><label class="field-label" for="pt-pw">비밀번호</label><div class="input-wrap"><input id="pt-pw" type="password" autocomplete="current-password" required lang="en" autocapitalize="none" autocorrect="off" spellcheck="false" minlength="6" maxlength="72" pattern="[!-~]{6,72}" title="영문·숫자·기호 6~72자 (한글·공백 불가)"></div><div class="actions"><button id="pt-login-btn" class="primary" type="submit">로그인</button></div></form>
+<form id="pt-login"><label class="field-label" for="pt-id">ID</label><div class="input-wrap"><input id="pt-id" required autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="ID"></div><label class="field-label" for="pt-pw">비밀번호</label><div class="input-wrap"><input id="pt-pw" type="password" autocomplete="current-password" required lang="en" autocapitalize="none" autocorrect="off" spellcheck="false" minlength="6" maxlength="72" pattern="[!-~]{6,72}" title="영문·숫자·기호 6~72자 (한글·공백 불가)"></div><label class="session-pref"><input id="pt-remember" type="checkbox">로그인 유지 (개인 기기에서만)</label><div class="actions"><button id="pt-login-btn" class="primary" type="submit">로그인</button></div></form>
 <form id="pt-join" hidden>
 <label class="field-label" for="pt-join-id">ID</label><div class="mol-search-row"><div class="input-wrap"><input id="pt-join-id" required maxlength="24" autocapitalize="none" spellcheck="false" placeholder="영문·숫자·밑줄 3~24자"></div><button id="pt-check" class="secondary" type="button">중복 확인</button></div><p id="pt-check-status" class="hint" aria-live="polite"></p>
 <label class="field-label" for="pt-join-id2">ID 확인</label><div class="input-wrap"><input id="pt-join-id2" required maxlength="24" autocapitalize="none" spellcheck="false" placeholder="ID 다시 입력"></div>
@@ -340,7 +353,7 @@ main{padding:36px 42px 60px;max-width:1220px;width:100%;margin:auto;align-self:s
 <div class="card portal-card"><div class="result-head"><h2 id="pt-user">내 계정</h2><button class="secondary" id="pt-logout" type="button">로그아웃</button></div><p id="pt-user-state" class="hint"></p><div class="actions"><button class="secondary" id="pt-profile-refresh" type="button">승인 상태 확인</button><button class="secondary" id="pt-pw-toggle" type="button">비밀번호 변경</button></div><form id="pt-pw-form" hidden><label class="field-label" for="pt-new-pw">새 비밀번호 (영문·숫자·기호 6자 이상)</label><div class="input-wrap"><input id="pt-new-pw" type="password" required autocomplete="new-password" lang="en" autocapitalize="none" autocorrect="off" spellcheck="false" minlength="6" maxlength="72" pattern="[!-~]{6,72}" title="영문·숫자·기호 6~72자 (한글·공백 불가)"></div><label class="field-label" for="pt-new-pw2">새 비밀번호 확인</label><div class="input-wrap"><input id="pt-new-pw2" type="password" required autocomplete="new-password" lang="en" autocapitalize="none" autocorrect="off" spellcheck="false" minlength="6" maxlength="72" pattern="[!-~]{6,72}" title="영문·숫자·기호 6~72자 (한글·공백 불가)"></div><div class="actions"><button type="submit" class="primary" id="pt-pw-save">변경</button></div></form><p id="pt-work-status" class="err" role="status"></p></div>
 <div id="pt-notes" hidden><div class="card portal-card"><div class="result-head"><h2>내 연구노트</h2><button type="button" class="primary" id="nt-add">＋ 작성</button></div><div class="input-wrap"><input id="nt-search" type="search" placeholder="제목 · 실험 번호 · 내용 검색"></div><p class="hint">본인 계정의 노트만 표시됩니다.</p><p id="nt-status" class="hint" role="status"></p></div>
 <div class="card portal-card" id="nt-edit-card" hidden><h2 id="nt-editor-heading">연구노트 작성</h2><form id="nt-form"><label class="field-label" for="nt-date">실험 날짜</label><div class="input-wrap"><input id="nt-date" type="date" required></div><label class="field-label" for="nt-number">실험 번호 (선택)</label><div class="input-wrap"><input id="nt-number" maxlength="100"></div><label class="field-label" for="nt-title">제목</label><div class="input-wrap"><input id="nt-title" required maxlength="200"></div><label class="field-label" for="nt-content">연구 내용</label><textarea class="portal-text" id="nt-content" rows="9" maxlength="30000" placeholder="실험 조건, 결과, 특이사항 등"></textarea><div class="actions"><button id="nt-save" class="primary" type="submit">저장</button><button id="nt-cancel" type="button" class="secondary">취소</button></div></form></div><div id="nt-list" class="ab-list"></div></div>
-<div class="card portal-card" id="pt-admin" hidden><h2>관리자 · 회원 관리</h2><p class="hint">승인, 비활성화, 임시 비밀번호 발급. 기존 비밀번호는 조회할 수 없습니다.</p><div class="actions"><button id="pt-members-refresh" type="button" class="secondary">회원 새로고침</button><button type="button" class="secondary" data-page="suggestions">건의사항 관리</button></div><div id="pt-members" class="ab-list"></div></div>
+<div class="card portal-card" id="pt-admin" hidden><h2>관리자 · 회원 관리 <span id="alert-panel-members" class="alert-badge" hidden></span></h2><p class="hint">승인, 비활성화, 임시 비밀번호 발급. 기존 비밀번호는 조회할 수 없습니다.</p><div class="actions"><button id="pt-members-refresh" type="button" class="secondary">회원 새로고침</button><button type="button" class="secondary" data-page="suggestions">건의사항 관리 <span id="alert-panel-sg" class="alert-badge" hidden></span></button></div><div id="pt-members" class="ab-list"></div></div>
 </div></section>
 </main>
 </div>
@@ -353,7 +366,7 @@ const fields=["reference","distance","ap","ml","dv"];
 let toastTimer;
 let currentPage=null;
 function validPage(page){return ["home","calculator","dose","prep","cell","antibodies","molarity","suggestions","research"].includes(page)?page:"home"}
-function renderPage(page){page=validPage(page);const changed=currentPage!==page;currentPage=page;["home","calculator","dose","prep","cell","antibodies","molarity","suggestions","research"].forEach(id=>$(id).hidden=id!==page);document.querySelectorAll(".nav button").forEach(btn=>{const active=btn.dataset.page===page||(btn.dataset.page==="prep"&&page==="dose");btn.classList.toggle("active",active);if(active)btn.setAttribute("aria-current","page");else btn.removeAttribute("aria-current")});if(changed){window.scrollTo(0,0);if(page==="antibodies")abOpenPage();if(page==="suggestions")sgLoad(true)}}
+function renderPage(page){page=validPage(page);const changed=currentPage!==page;currentPage=page;["home","calculator","dose","prep","cell","antibodies","molarity","suggestions","research"].forEach(id=>$(id).hidden=id!==page);document.querySelectorAll(".nav button").forEach(btn=>{const active=btn.dataset.page===page||(btn.dataset.page==="prep"&&page==="dose");btn.classList.toggle("active",active);if(active)btn.setAttribute("aria-current","page");else btn.removeAttribute("aria-current")});if(changed){window.scrollTo(0,0);if(page==="antibodies")abOpenPage();if(page==="suggestions")sgLoad(true);if(page==="research"&&ptProfile){ntLoad();if(ptIsAdmin())ptMembers()}if(page==="home"&&ptIsAdmin())refreshAlerts()}}
 function switchPage(page,replace=false){page=validPage(page);if(page===currentPage&&!replace)return;const state={toolkitPage:page,toolkitPrevious:replace?null:currentPage};if(replace)history.replaceState(state,"","#"+page);else history.pushState(state,"","#"+page);renderPage(page)}
 function goBack(){if(currentPage==="home"||!currentPage)return;if(history.state&&history.state.toolkitPrevious&&history.state.toolkitPrevious!==currentPage)history.back();else switchPage("home",true)}
 document.querySelectorAll("[data-page]").forEach(btn=>btn.addEventListener("click",()=>{if(btn.dataset.page==="home"&&currentPage!=="home")goBack();else switchPage(btn.dataset.page)}));
@@ -471,7 +484,48 @@ const AB_PUBLISHABLE_KEY = "sb_publishable_pUVQLiW6dQttasnWJPQ3-w_4xkgp5P5";
 const AB_SHARED_EMAIL = "lab-inventory@example.com";
 const abFieldNames=["kind","name","brand","catalog","category","host","reactivity","clonality","isotype","application","dilution","storage","location","link","notes"];
 const abLabels={kind:"종류",name:"타깃 / 제품명",brand:"제조사",catalog:"Cat.No.",category:"Category",host:"Host",reactivity:"Reactivity",clonality:"Clonality",isotype:"Isotype",application:"Application",dilution:"Dilution Ratio",storage:"보관 온도",location:"보관 위치",link:"링크 / 참고",notes:"메모",low_stock:"잔량 거의 없음"};
-let abToken="",abRows=[],abEditing=null,abBusy=false,abLogOffset=0,abLogOpen=false;
+// Store only server-issued session tokens, never passwords. Separate inventory/member sessions.
+function makeSession(name,onInvalid){
+ const key="lab-toolkit:"+name+":session:v1";
+ let state=null,mode="session",generation=0,pending=null,stored=false;
+ const area=m=>m==="local"?window.localStorage:window.sessionStorage;
+ function read(m){try{const d=JSON.parse(area(m).getItem(key)||"null");return d&&typeof d.access_token==="string"&&typeof d.refresh_token==="string"&&Number.isFinite(d.expires_at)&&typeof d.sid==="string"?d:null}catch{return null}}
+ function remove(m){try{area(m).removeItem(key)}catch{}}
+ function write(){try{area(mode).setItem(key,JSON.stringify(state));stored=true}catch{stored=false}}
+ function normalize(d,sid){if(!d?.access_token||!d?.refresh_token)throw Error("인증 세션 응답이 올바르지 않습니다.");return {access_token:d.access_token,refresh_token:d.refresh_token,expires_at:Number(d.expires_at)||Math.floor(Date.now()/1000)+(Number(d.expires_in)||3600),sid}}
+ function start(d,remember){generation++;pending=null;state=normalize(d,crypto.randomUUID?.()||String(Date.now())+Math.random());mode=remember?"local":"session";remove("session");remove("local");write();return state.access_token}
+ function restore(){if(!state){state=read("session");mode="session";if(!state){state=read("local");mode="local"}stored=!!state}return state?.access_token||""}
+ function clear(revoke=false){const old=state;generation++;pending=null;state=null;remove("session");if(old&&read("local")?.sid===old.sid)remove("local");if(revoke&&old?.access_token)fetch(AB_SUPABASE_URL.replace(/\/$/,"")+"/auth/v1/logout?scope=local",{method:"POST",headers:{apikey:AB_PUBLISHABLE_KEY,Authorization:"Bearer "+old.access_token}}).catch(()=>{})}
+ function sync(){if(mode!=="local"||!state||!stored)return;const latest=read("local");if(latest?.sid===state.sid){state=latest;return}clear();onInvalid("다른 탭에서 로그아웃했거나 계정이 변경되었습니다. 다시 로그인하세요.");throw Error("세션 종료")}
+ async function token(force=false){
+  if(!state)throw Error("로그인이 필요합니다.");
+  sync();if(!force&&state.expires_at>Date.now()/1000+60)return state.access_token;
+  if(pending)return pending;
+  const epoch=generation,previous=state.access_token;
+  const work=async()=>{
+   if(epoch!==generation||!state)throw Error("세션 종료");
+   sync();
+   if(state.expires_at>Date.now()/1000+60&&(!force||state.access_token!==previous))return state.access_token;
+   const resp=await fetch(AB_SUPABASE_URL.replace(/\/$/,"")+"/auth/v1/token?grant_type=refresh_token",{method:"POST",headers:{apikey:AB_PUBLISHABLE_KEY,"Content-Type":"application/json"},body:JSON.stringify({refresh_token:state.refresh_token}),cache:"no-store"});
+   let d=null;try{d=await resp.json()}catch{}
+   if(epoch!==generation||!state)throw Error("세션 종료");
+   if(!resp.ok){
+    if([400,401,403].includes(resp.status)){clear();onInvalid("로그인 세션이 만료되었습니다. 다시 로그인하세요.")}
+    throw Error("세션 갱신 실패 ("+resp.status+").");
+   }
+   sync();state=normalize(d,state.sid);write();return state.access_token;
+  };
+  const task=()=>work();
+  pending=mode==="local"&&navigator.locks?navigator.locks.request(key,task):task();
+  const thisPending=pending;
+  try{return await thisPending}finally{if(pending===thisPending)pending=null}
+ }
+ window.addEventListener("storage",e=>{if(e.key===key&&mode==="local"&&state){try{sync()}catch{}}});
+ return {start,restore,clear,token};
+}
+const abSession=makeSession("inventory",msg=>abLogout(msg,false));
+const ptSession=makeSession("member",msg=>{ptLogout(false);$("pt-auth-status").textContent=msg});
+let abEpoch=0,abToken="",abRows=[],abEditing=null,abBusy=false,abLogOffset=0,abLogOpen=false;
 function abConfigured(){return /^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/i.test(AB_SUPABASE_URL)&&(/^(sb_publishable_|eyJ)/.test(AB_PUBLISHABLE_KEY))}
 function abEl(tag,cls,txt){const el=document.createElement(tag);if(cls)el.className=cls;if(txt!==undefined)el.textContent=String(txt);return el}
 function abButton(label,handler,cls="secondary"){const b=abEl("button",cls,label);b.type="button";b.addEventListener("click",handler);return b}
@@ -488,14 +542,15 @@ $("ab-password").addEventListener("compositionstart",()=>{abPasswordComposing=tr
 $("ab-password").addEventListener("compositionend",()=>{abPasswordComposing=false});
 $("ab-password").addEventListener("keydown",e=>{if(e.key==="Enter"&&(e.isComposing||abPasswordComposing||e.keyCode===229))e.preventDefault()});
 $("ab-password-show").addEventListener("click",()=>{const show=$("ab-password").type!=="text";$("ab-password").type=show?"text":"password";$("ab-password-show").textContent=show?"숨기기":"보기";$("ab-password-show").setAttribute("aria-pressed",String(show))});
-function abLogout(msg=""){abHidePassword();abPasswordComposing=false;abToken="";abRows=[];abEditing=null;abLogOpen=false;abLogOffset=0;$("ab-list").replaceChildren();$("ab-log-list").replaceChildren();$("ab-form-card").hidden=true;$("ab-log-card").hidden=true;$("ab-workspace").hidden=true;$("ab-login-card").hidden=false;$("ab-password").value="";$("ab-login-error").textContent=msg}
-async function abFetch(path,options={},auth=true){
+function abLogout(msg="",revoke=true){abEpoch++;abSession.clear(revoke);abHidePassword();abPasswordComposing=false;abToken="";abRows=[];abEditing=null;abLogOpen=false;abLogOffset=0;$("ab-list").replaceChildren();$("ab-log-list").replaceChildren();$("ab-form-card").hidden=true;$("ab-log-card").hidden=true;$("ab-workspace").hidden=true;$("ab-login-card").hidden=false;$("ab-password").value="";$("ab-login-error").textContent=msg}
+async function abFetch(path,options={},auth=true,retry=true){
  const headers={apikey:AB_PUBLISHABLE_KEY,"Content-Type":"application/json",...(options.headers||{})};
- if(auth)headers.Authorization="Bearer "+abToken;
+ if(auth){abToken=await abSession.token();headers.Authorization="Bearer "+abToken;}
  const response=await fetch(AB_SUPABASE_URL.replace(/\/$/,"")+path,{...options,headers,cache:"no-store"});
  const raw=await response.text();let data=null;try{data=raw?JSON.parse(raw):null}catch{}
  if(!response.ok){
- if(auth&&response.status===401){abLogout("접속 시간이 만료되었습니다. 다시 접속하세요.");throw Error("접속 만료")}
+ if(auth&&response.status===401&&retry){abToken=await abSession.token(true);return abFetch(path,options,auth,false)}
+ if(auth&&response.status===401){abLogout("접속 시간이 만료되었습니다. 다시 접속하세요.",false);throw Error("접속 만료")}
  if(auth&&response.status===404)throw Error("재고 테이블을 찾지 못했습니다 (404). 관리자에게 초기 SQL 실행 여부를 확인하세요.");
  if(!auth){const reason=data?.error_code||data?.code;let msg="접속하지 못했습니다. 등록된 계정과 접속코드를 확인하세요.";if(reason==="invalid_credentials")msg="등록된 계정 또는 접속코드가 일치하지 않습니다. 한글은 영문 두벌식 자판 값으로 자동 변환됩니다.";else if(reason==="email_not_confirmed")msg="공용 계정의 이메일 확인 상태를 관리자에게 확인하세요.";else if(response.status===429)msg="접속 요청이 너무 많습니다. 잠시 후 다시 시도하세요.";else if(response.status===401||response.status===403||response.status===404)msg="인증 또는 서버 설정을 확인하세요 ("+response.status+").";else if(response.status>=500)msg="인증 서버 오류입니다 ("+response.status+"). 잠시 후 다시 시도하세요.";throw Error(msg)}
  throw Error("서버 요청에 실패했습니다 ("+response.status+").")
@@ -507,7 +562,7 @@ function abSetBusy(value){abBusy=value;["ab-add","ab-refresh","ab-show-log","ab-
 function abOpenPage(){
  if(!abConfigured()){$("ab-setup-note").textContent="공유 데이터베이스 연결이 필요합니다. 관리자에게 문의하세요.";$("ab-login-form").hidden=true;return}
  $("ab-login-form").hidden=false;
- if(abToken)abLoad();
+ if(abToken){$("ab-login-card").hidden=true;$("ab-workspace").hidden=false;abLoad();}
 }
 $("ab-login-form").addEventListener("submit",async e=>{
  e.preventDefault();if(!abConfigured()||abPasswordComposing||$("ab-login-submit").disabled)return;
@@ -518,21 +573,21 @@ $("ab-login-form").addEventListener("submit",async e=>{
  try{
   const result=await abFetch("/auth/v1/token?grant_type=password",{method:"POST",body:JSON.stringify({email:AB_SHARED_EMAIL,password:pass})},false);
   if(!result?.access_token)throw Error("인증 응답을 확인할 수 없습니다.");
-  abToken=result.access_token;abHidePassword();$("ab-password").value="";$("ab-login-card").hidden=true;$("ab-workspace").hidden=false;await abLoad();
+  abToken=abSession.start(result,$("ab-remember").checked);abHidePassword();$("ab-password").value="";$("ab-login-card").hidden=true;$("ab-workspace").hidden=false;await abLoad();
  }catch(err){abLogout(err.message)}finally{$("ab-login-submit").disabled=false}
 });
 $("ab-logout").addEventListener("click",()=>abLogout());
 async function abLoad(){
  if(!abToken||abBusy)return;
- abSetBusy(true);abError("");$("ab-status").textContent="목록 불러오는 중...";
+ const epoch=abEpoch;abSetBusy(true);abError("");$("ab-status").textContent="목록 불러오는 중...";
  try{
   const all=[];for(let offset=0;;offset+=200){
    const rows=await abFetch("/rest/v1/lab_antibodies?select=*&order=id.asc&limit=200&offset="+offset);
    if(!Array.isArray(rows))throw Error("목록 응답 오류");
    all.push(...rows);if(rows.length<200)break;
   }
-  abRows=all;abRender();$("ab-status").textContent="서버 동기화: "+new Date().toLocaleTimeString("ko-KR");
- }catch(err){abRows=[];abRender();abError(err.message);$("ab-status").textContent="동기화 실패 · 새로고침하세요."}finally{abSetBusy(false)}
+  if(epoch!==abEpoch)return;abRows=all;abRender();$("ab-status").textContent="서버 동기화: "+new Date().toLocaleTimeString("ko-KR");
+ }catch(err){if(epoch!==abEpoch)return;abRows=[];abRender();abError(err.message);$("ab-status").textContent="동기화 실패 · 새로고침하세요."}finally{abSetBusy(false)}
 }
 function abSafeLink(value){try{const u=new URL(value);return ["https:","http:"].includes(u.protocol)?u.href:null}catch{return null}}
 function abDisplayValue(key,value){return key==="low_stock"?(value?"잔량 거의 없음":"미표시"):String(value??"")}
@@ -658,10 +713,14 @@ function ptReady(){return ptProfile?.state==="approved"&&!ptProfile.must_change}
 async function ptApi(path,options={},token=""){
  const headers={apikey:AB_PUBLISHABLE_KEY,"Content-Type":"application/json",...(options.headers||{})};if(token)headers.Authorization="Bearer "+token;
  const r=await fetch(AB_SUPABASE_URL.replace(/\/$/,"")+path,{...options,headers,cache:"no-store"});
- let d=null;try{d=await r.json()}catch{}if(!r.ok)throw Error(typeof d?.error==="string"?d.error:r.status===404?"공유 기능 서버 설정이 아직 필요합니다.":"요청 실패 ("+r.status+").");return d;
+ let d=null;try{d=await r.json()}catch{}if(!r.ok){const error=Error(typeof d?.error==="string"?d.error:r.status===404?"공유 기능 서버 설정이 아직 필요합니다.":"요청 실패 ("+r.status+").");error.status=r.status;throw error}return d;
 }
-function ptEdge(action,data={},auth=false){return ptApi("/functions/v1/clever-task",{method:"POST",body:JSON.stringify({action,...data})},auth?ptToken:"")}
-function ptRest(path,opt={}){if(!ptToken)throw Error("로그인이 필요합니다.");return ptApi("/rest/v1/"+path,opt,ptToken)}
+async function ptAuthenticated(path,opt){
+ ptToken=await ptSession.token();
+ try{return await ptApi(path,opt,ptToken)}catch(e){if(e.status!==401)throw e;ptToken=await ptSession.token(true);return ptApi(path,opt,ptToken)}
+}
+function ptEdge(action,data={},auth=false){const path="/functions/v1/clever-task",opt={method:"POST",body:JSON.stringify({action,...data})};return auth?ptAuthenticated(path,opt):ptApi(path,opt)}
+function ptRest(path,opt={}){return ptAuthenticated("/rest/v1/"+path,opt)}
 function ptShowTab(join){$("pt-login").hidden=join;$("pt-join").hidden=!join;$("pt-login-tab").classList.toggle("selected",!join);$("pt-join-tab").classList.toggle("selected",join);$("pt-login-tab").setAttribute("aria-pressed",String(!join));$("pt-join-tab").setAttribute("aria-pressed",String(join));$("pt-auth-status").textContent=""}
 $("pt-login-tab").addEventListener("click",()=>ptShowTab(false));$("pt-join-tab").addEventListener("click",()=>ptShowTab(true));
 function ptInvalidateCheck(){ptChecked="";ptCheckEpoch++;$("pt-check-status").textContent="중복 확인이 필요합니다."}
@@ -671,10 +730,10 @@ $("pt-join").addEventListener("submit",async e=>{e.preventDefault();const id=ptI
  if(!ptValidId(id)||id!==id2)throw Error("ID와 ID 확인이 일치해야 합니다.");if(ptChecked!==id)throw Error("ID 중복 확인을 먼저 진행하세요.");if(!name||!affiliation)throw Error("이름과 소속을 입력하세요.");if(!ptValidPw(password)||password!==$("pt-join-pw2").value)throw Error("비밀번호는 영문·숫자·기호 6자 이상이며 확인 값과 일치해야 합니다.");
  $("pt-join-btn").disabled=true;await ptEdge("signup",{id,name,affiliation,password});["pt-join-id","pt-join-id2","pt-name","pt-affiliation","pt-join-pw","pt-join-pw2"].forEach(k=>$(k).value="");["pt-join-pw","pt-join-pw2"].forEach(ptPasswordInput);ptInvalidateCheck();ptShowTab(false);$("pt-id").value=id;$("pt-auth-status").textContent="가입 요청 완료. 관리자 승인 후 연구노트를 사용할 수 있습니다.";
  }catch(err){$("pt-auth-status").textContent=err.message}finally{$("pt-join-btn").disabled=false}});
-$("pt-login").addEventListener("submit",async e=>{e.preventDefault();const id=ptId($("pt-id").value),password=$("pt-pw").value;if(!ptValidPw(password)||(!ptValidId(id)&&id!=="admin")){$("pt-auth-status").textContent="ID와 비밀번호를 확인하세요.";return}$("pt-login-btn").disabled=true;try{const d=await ptApi("/auth/v1/token?grant_type=password",{method:"POST",body:JSON.stringify({email:id==="admin"?ptAdminEmail:id+"@labtoolkit.example.com",password})});if(!d?.access_token)throw Error("인증 응답 오류");ptToken=d.access_token;$("pt-pw").value="";await ptLoadProfile()}catch(err){ptLogout();$("pt-auth-status").textContent="접속에 실패했습니다. ID·비밀번호 또는 서버 설정을 확인하세요. "+err.message}finally{$("pt-login-btn").disabled=false}});
-function ptLogout(){ptEpoch++;ptToken="";ptProfile=null;ptNotes=[];ntEditing=null;$("nt-list").replaceChildren();$("pt-members").replaceChildren();$("nt-edit-card").hidden=true;["nt-date","nt-number","nt-title","nt-content","pt-pw","pt-new-pw","pt-new-pw2"].forEach(k=>$(k).value="");["pt-pw","pt-new-pw","pt-new-pw2"].forEach(ptPasswordInput);$("pt-auth").hidden=false;$("pt-workspace").hidden=true;$("pt-notes").hidden=true;$("pt-admin").hidden=true;$("pt-pw-form").hidden=true;$("pt-work-status").textContent="";if(currentPage==="suggestions")sgLoad(true)}
-$("pt-logout").addEventListener("click",ptLogout);
-async function ptLoadProfile(){const epoch=++ptEpoch;const profiles=await ptRest("lab_members?select=*&limit=1");if(epoch!==ptEpoch)return;if(!profiles?.length)throw Error("등록된 회원 정보가 없습니다.");ptProfile=profiles[0];$("pt-auth").hidden=true;$("pt-workspace").hidden=false;$("pt-user").textContent=ptProfile.name+" · "+ptProfile.login_id;$("pt-user-state").textContent=ptProfile.state==="pending"?"가입 승인 대기 중":ptProfile.state==="disabled"?"비활성화된 계정":ptProfile.must_change?"임시 비밀번호입니다. 새 비밀번호를 설정하세요.":"승인된 회원 · "+ptProfile.affiliation;$("pt-pw-form").hidden=!ptProfile.must_change;$("pt-pw-toggle").hidden=ptProfile.state!=="approved";$("pt-notes").hidden=!ptReady();$("pt-admin").hidden=!ptIsAdmin();if(ptReady())await ntLoad();else{ptNotes=[];$("nt-list").replaceChildren()}if(ptIsAdmin())await ptMembers()}
+$("pt-login").addEventListener("submit",async e=>{e.preventDefault();const id=ptId($("pt-id").value),password=$("pt-pw").value;if(!ptValidPw(password)||(!ptValidId(id)&&id!=="admin")){$("pt-auth-status").textContent="ID와 비밀번호를 확인하세요.";return}$("pt-login-btn").disabled=true;try{const d=await ptApi("/auth/v1/token?grant_type=password",{method:"POST",body:JSON.stringify({email:id==="admin"?ptAdminEmail:id+"@labtoolkit.example.com",password})});if(!d?.access_token)throw Error("인증 응답 오류");ptToken=ptSession.start(d,$("pt-remember").checked);$("pt-pw").value="";await ptLoadProfile()}catch(err){ptLogout(false);$("pt-auth-status").textContent="접속에 실패했습니다. ID·비밀번호 또는 서버 설정을 확인하세요. "+err.message}finally{$("pt-login-btn").disabled=false}});
+function ptLogout(revoke=true){ptSession.clear(revoke===true);ptEpoch++;ptToken="";ptProfile=null;ptNotes=[];ntEditing=null;$("nt-list").replaceChildren();$("pt-members").replaceChildren();$("nt-edit-card").hidden=true;["nt-date","nt-number","nt-title","nt-content","pt-pw","pt-new-pw","pt-new-pw2"].forEach(k=>$(k).value="");["pt-pw","pt-new-pw","pt-new-pw2"].forEach(ptPasswordInput);$("pt-auth").hidden=false;$("pt-workspace").hidden=true;$("pt-notes").hidden=true;$("pt-admin").hidden=true;$("pt-pw-form").hidden=true;$("pt-work-status").textContent="";clearAlerts();sgRender()}
+$("pt-logout").addEventListener("click",()=>ptLogout());
+async function ptLoadProfile(){const epoch=++ptEpoch;const profiles=await ptRest("lab_members?select=*&limit=1");if(epoch!==ptEpoch)return;if(!profiles?.length)throw Error("등록된 회원 정보가 없습니다.");ptProfile=profiles[0];$("pt-auth").hidden=true;$("pt-workspace").hidden=false;$("pt-user").textContent=ptProfile.name+" · "+ptProfile.login_id;$("pt-user-state").textContent=ptProfile.state==="pending"?"가입 승인 대기 중":ptProfile.state==="disabled"?"비활성화된 계정":ptProfile.must_change?"임시 비밀번호입니다. 새 비밀번호를 설정하세요.":"승인된 회원 · "+ptProfile.affiliation;$("pt-pw-form").hidden=!ptProfile.must_change;$("pt-pw-toggle").hidden=ptProfile.state!=="approved";$("pt-notes").hidden=!ptReady();$("pt-admin").hidden=!ptIsAdmin();if(ptReady()&&currentPage==="research")await ntLoad();else{ptNotes=[];$("nt-list").replaceChildren()}if(ptIsAdmin()){refreshAlerts();if(currentPage==="research")await ptMembers()}else clearAlerts();sgRender()}
 $("pt-profile-refresh").addEventListener("click",async()=>{try{$("pt-work-status").textContent="";await ptLoadProfile()}catch(e){$("pt-work-status").textContent=e.message}});
 $("pt-pw-toggle").addEventListener("click",()=>{$("pt-pw-form").hidden=!$("pt-pw-form").hidden});
 $("pt-pw-form").addEventListener("submit",async e=>{e.preventDefault();const password=$("pt-new-pw").value;try{if(!ptValidPw(password)||password!==$("pt-new-pw2").value)throw Error("영문·숫자·기호 6자 이상 비밀번호와 확인 값을 입력하세요.");$("pt-pw-save").disabled=true;await ptEdge("change-password",{password},true);ptLogout();$("pt-auth-status").textContent="비밀번호가 변경되었습니다. 새 비밀번호로 다시 로그인하세요."}catch(err){$("pt-work-status").textContent=err.message}finally{$("pt-pw-save").disabled=false}});
@@ -685,14 +744,50 @@ function ntDate(){const n=new Date();return n.getFullYear()+"-"+String(n.getMont
 function ntEdit(r=null){if(!ptReady())return;ntEditing=r?.id??null;$("nt-editor-heading").textContent=r?"연구노트 수정":"연구노트 작성";$("nt-date").value=r?.experiment_date||ntDate();$("nt-number").value=r?.experiment_no||"";$("nt-title").value=r?.title||"";$("nt-content").value=r?.content||"";$("nt-edit-card").hidden=false;$("nt-edit-card").scrollIntoView({behavior:"smooth"})}
 $("nt-add").addEventListener("click",()=>ntEdit());$("nt-cancel").addEventListener("click",()=>{$("nt-edit-card").hidden=true;ntEditing=null});
 $("nt-form").addEventListener("submit",async e=>{e.preventDefault();if(!ptReady())return;const values={experiment_date:$("nt-date").value,experiment_no:$("nt-number").value.trim(),title:$("nt-title").value.trim(),content:$("nt-content").value};if(!values.title||!values.experiment_date)return;$("nt-save").disabled=true;try{const a=await ptRest("lab_research_notes"+(ntEditing?"?id=eq."+encodeURIComponent(ntEditing):""),{method:ntEditing?"PATCH":"POST",headers:{Prefer:"return=representation"},body:JSON.stringify(values)});if(a?.length!==1)throw Error("저장 실패");$("nt-edit-card").hidden=true;ntEditing=null;await ntLoad()}catch(err){$("nt-status").textContent=err.message}finally{$("nt-save").disabled=false}});
-async function ptMembers(){if(!ptIsAdmin())return;const epoch=ptEpoch;try{const d=await ptEdge("members",{},true);if(epoch!==ptEpoch)return;const list=$("pt-members");list.replaceChildren();for(const m of d.rows){const c=abEl("article","card");c.append(abEl("strong","",m.name+" ("+m.login_id+")"),abEl("p","small",m.affiliation+" · "+({pending:"승인 대기",approved:"승인",disabled:"비활성"}[m.state])));if(m.role==="member"){const a=abEl("div","actions");a.append(abButton(m.state==="approved"?"비활성화":"승인",async()=>{try{await ptEdge("member-state",{user_id:m.user_id,state:m.state==="approved"?"disabled":"approved"},true);await ptMembers()}catch(e){$("pt-work-status").textContent=e.message}}),abButton("임시 비밀번호 발급",async()=>{if(!confirm("이 회원의 기존 비밀번호를 무효화하고 임시 비밀번호를 발급할까요?"))return;try{const d=await ptEdge("member-reset",{user_id:m.user_id},true);prompt("임시 비밀번호입니다. 해당 회원에게만 전달하세요. 로그인 후 변경해야 합니다.",d.temporary_password)}catch(e){$("pt-work-status").textContent=e.message}}));c.append(a)}list.append(c)}}catch(err){$("pt-work-status").textContent=err.message}}
-$("pt-members-refresh").addEventListener("click",ptMembers);
+async function ptMembers(){if(!ptIsAdmin())return;const epoch=ptEpoch;try{const d=await ptEdge("members",{},true);if(epoch!==ptEpoch)return;const list=$("pt-members");list.replaceChildren();for(const m of d.rows){const c=abEl("article","card");c.append(abEl("strong","",m.name+" ("+m.login_id+")"),abEl("p","small",m.affiliation+" · "+({pending:"승인 대기",approved:"승인",disabled:"비활성"}[m.state])));if(m.role==="member"){const a=abEl("div","actions");a.append(abButton(m.state==="approved"?"비활성화":"승인",async()=>{try{await ptEdge("member-state",{user_id:m.user_id,state:m.state==="approved"?"disabled":"approved"},true);await ptMembers();refreshAlerts()}catch(e){$("pt-work-status").textContent=e.message}}),abButton("임시 비밀번호 발급",async()=>{if(!confirm("이 회원의 기존 비밀번호를 무효화하고 임시 비밀번호를 발급할까요?"))return;try{const d=await ptEdge("member-reset",{user_id:m.user_id},true);prompt("임시 비밀번호입니다. 해당 회원에게만 전달하세요. 로그인 후 변경해야 합니다.",d.temporary_password)}catch(e){$("pt-work-status").textContent=e.message}}));c.append(a)}list.append(c)}}catch(err){$("pt-work-status").textContent=err.message}}
+$("pt-members-refresh").addEventListener("click",()=>{ptMembers();refreshAlerts()});
 async function sgLoad(reset=false){if(sgBusy)return;sgBusy=true;if(reset){sgRows=[];sgOffset=0}$("sg-status").textContent="불러오는 중...";try{const d=await ptEdge("suggest-list",{offset:sgOffset});sgRows.push(...d.rows);sgOffset+=d.rows.length;$("sg-more").hidden=d.rows.length<50;sgRender();$("sg-status").textContent=""}catch(e){$("sg-status").textContent=e.message}finally{sgBusy=false}}
-function sgRender(){const list=$("sg-list");list.replaceChildren();if(!sgRows.length)list.append(abEl("p","card hint","등록된 건의사항이 없습니다."));for(const r of sgRows){const c=abEl("article","card"),head=abEl("div","result-head");head.append(abEl("strong","",r.author),abEl("span","status",r.status));c.append(head,abEl("p","small",new Date(r.created_at).toLocaleString("ko-KR")),abEl("p","portal-body",r.content));if(r.reply){const box=abEl("div","portal-reply");box.append(abEl("strong","","관리자 답변"),abEl("p","portal-body",r.reply),abEl("span","small",r.replied_at?new Date(r.replied_at).toLocaleString("ko-KR"):""));c.append(box)}if(ptIsAdmin()){const actions=abEl("div","actions");actions.append(abButton("답변 / 상태",async()=>{const reply=prompt("관리자 답변",r.reply||"");if(reply===null)return;const status=prompt("상태: 접수 / 검토 중 / 반영 완료",r.status);if(status===null)return;try{await ptEdge("suggest-reply",{id:r.id,reply,status},true);await sgLoad(true)}catch(e){$("sg-status").textContent=e.message}}),abButton("삭제",async()=>{if(!confirm("이 건의사항을 삭제할까요?"))return;try{await ptEdge("suggest-delete",{id:r.id},true);await sgLoad(true)}catch(e){$("sg-status").textContent=e.message}},"secondary ab-delete"));c.append(actions)}list.append(c)}}
-$("sg-form").addEventListener("submit",async e=>{e.preventDefault();const author=$("sg-author").value.trim(),content=$("sg-content").value.trim();if(!author||!content)return;$("sg-send").disabled=true;try{await ptEdge("suggest-add",{author,content});$("sg-content").value="";await sgLoad(true);$("sg-status").textContent="등록되었습니다."}catch(err){$("sg-status").textContent=err.message}finally{$("sg-send").disabled=false}});
-$("sg-refresh").addEventListener("click",()=>sgLoad(true));$("sg-more").addEventListener("click",()=>sgLoad());
+function sgRender(){const list=$("sg-list");list.replaceChildren();if(!sgRows.length)list.append(abEl("p","card hint","등록된 건의사항이 없습니다."));for(const r of sgRows){const c=abEl("article","card"),head=abEl("div","result-head");head.append(abEl("strong","",r.author),abEl("span","status",r.status));c.append(head,abEl("p","small",new Date(r.created_at).toLocaleString("ko-KR")),abEl("p","portal-body",r.content));if(r.reply){const box=abEl("div","portal-reply");box.append(abEl("strong","","관리자 답변"),abEl("p","portal-body",r.reply),abEl("span","small",r.replied_at?new Date(r.replied_at).toLocaleString("ko-KR"):""));c.append(box)}if(ptIsAdmin()){const actions=abEl("div","actions");actions.append(abButton("답변 / 상태",async()=>{const reply=prompt("관리자 답변",r.reply||"");if(reply===null)return;const status=prompt("상태: 접수 / 검토 중 / 반영 완료",r.status);if(status===null)return;try{await ptEdge("suggest-reply",{id:r.id,reply,status},true);await sgLoad(true);refreshAlerts()}catch(e){$("sg-status").textContent=e.message}}),abButton("삭제",async()=>{if(!confirm("이 건의사항을 삭제할까요?"))return;try{await ptEdge("suggest-delete",{id:r.id},true);await sgLoad(true);refreshAlerts()}catch(e){$("sg-status").textContent=e.message}},"secondary ab-delete"));c.append(actions)}list.append(c)}}
+$("sg-form").addEventListener("submit",async e=>{e.preventDefault();const author=$("sg-author").value.trim(),content=$("sg-content").value.trim();if(!author||!content)return;$("sg-send").disabled=true;try{await ptEdge("suggest-add",{author,content});$("sg-content").value="";await sgLoad(true);$("sg-status").textContent="등록되었습니다.";refreshAlerts()}catch(err){$("sg-status").textContent=err.message}finally{$("sg-send").disabled=false}});
+$("sg-refresh").addEventListener("click",()=>{sgLoad(true);refreshAlerts()});$("sg-more").addEventListener("click",()=>sgLoad());
 
+let alertRequest=0,alertLast=0;
+const alertIds=["alert-total","alert-home-sg","alert-home-members","alert-tile-sg","alert-tile-members","alert-panel-sg","alert-panel-members"];
+function alertBadge(id,count,label){const el=$(id);el.hidden=!(count>0);el.textContent=count>99?"99+":String(count||"");el.setAttribute("aria-label",label+" "+count+"건");el.title=label+" "+count+"건";}
+function clearAlerts(){alertRequest++;alertLast=0;alertIds.forEach(id=>alertBadge(id,0,"알림"));$("admin-alerts").hidden=true;$("header-alert").hidden=true;$("alert-status").textContent=""}
+async function refreshAlerts(){
+ if(!ptIsAdmin())return;
+ const request=++alertRequest,epoch=ptEpoch;$("admin-alerts").hidden=false;$("header-alert").hidden=false;
+ try{
+  const d=await ptEdge("admin-alerts",{},true);
+  if(request!==alertRequest||epoch!==ptEpoch||!ptIsAdmin())return;
+  if(!Number.isSafeInteger(d?.pending_members)||!Number.isSafeInteger(d?.open_suggestions))throw Error("알림 응답을 확인하세요.");
+  const m=d.pending_members,g=d.open_suggestions;
+  alertBadge("alert-total",m+g,"전체 미처리");
+  ["alert-home-sg","alert-tile-sg","alert-panel-sg"].forEach(id=>alertBadge(id,g,"미처리 건의사항"));
+  ["alert-home-members","alert-tile-members","alert-panel-members"].forEach(id=>alertBadge(id,m,"가입 승인 대기"));
+  alertLast=Date.now();$("alert-status").textContent=m+g?"미처리 건의사항 "+g+"건 · 가입 승인 대기 "+m+"건":"새로 처리할 알림이 없습니다.";
+ }catch(e){
+  if(request!==alertRequest||epoch!==ptEpoch||!ptIsAdmin())return;
+  if(e.status===403){ptLogout(false);$("pt-auth-status").textContent="관리자 권한을 다시 확인하려면 로그인하세요.";return}
+  $("alert-status").textContent="알림을 갱신하지 못했습니다. "+(alertLast?"이전 조회 결과를 표시 중입니다. ":"")+"잠시 후 새로고침하세요.";
+ }
+}
+$("alert-refresh").addEventListener("click",refreshAlerts);
+$("header-alert").addEventListener("click",()=>{switchPage("home");$("admin-alerts").scrollIntoView({block:"start",behavior:"smooth"});refreshAlerts()});
+$("alert-open-members").addEventListener("click",()=>{switchPage("research");$("pt-admin").scrollIntoView({block:"start",behavior:"smooth"})});
+async function restoreMember(){
+ if(!ptToken||$("pt-login-btn").disabled)return;
+ $("pt-login-btn").disabled=true;$("pt-auth-status").textContent="로그인 세션 확인 중...";
+ try{await ptLoadProfile();$("pt-auth-status").textContent=""}
+ catch(e){if(ptToken)$("pt-auth-status").textContent="세션 확인 실패. 연결을 확인한 뒤 새로고침하거나 다시 로그인하세요."}
+ finally{$("pt-login-btn").disabled=false}
+}
+abToken=abSession.restore();ptToken=ptSession.restore();
+setInterval(()=>{if(!document.hidden&&ptIsAdmin())refreshAlerts()},30000);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden){if(ptToken&&!ptProfile)restoreMember();else if(ptIsAdmin())refreshAlerts();if(currentPage==="antibodies"&&abToken)abLoad()}});
 setSpecies("Rat",false);{const initial=validPage(location.hash.slice(1));if(history.state&&history.state.toolkitPage===initial)renderPage(initial);else switchPage(initial,true)}
+restoreMember();
 </script>
 </body>
 </html>
